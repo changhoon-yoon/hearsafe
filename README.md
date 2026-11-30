@@ -44,26 +44,7 @@
 
 ### 시스템 구조
 
-```mermaid
-flowchart LR
-    subgraph NODE["안경 노드 (ESP32-S3)"]
-        MIC["INMP441 ×4<br/>48kHz I2S 수신"] --> DOA["온셋 정렬 + GCC-PHAT<br/>TDOA → 방향각 φ"]
-        IMU["MPU-9250 계열 IMU<br/>yaw 적분"] --> EVT["방향 이벤트<br/>φ + 발생 시점 yaw"]
-        DOA --> EVT
-        MIC --> AUD["16kHz 오디오"]
-    end
-    subgraph PC["PC (serve.py 중계 서버)"]
-        YAM["YAMNet 분류<br/>521클래스 + 커스텀 지문"] --> FUSE["방향 × 종류 융합<br/>최근 2초 이내 이벤트"]
-    end
-    subgraph UI["브라우저 대시보드"]
-        DASH["doa-compass.html<br/>PC · 태블릿 · 폰 동시 시청"]
-    end
-    EVT -->|"WiFi TCP 9000 · JSON"| FUSE
-    AUD -->|"같은 연결 · 약 46KB/s"| YAM
-    FUSE -->|SSE| DASH
-```
-
-WiFi를 쓸 수 없을 때는 같은 JSON을 USB 시리얼(921600bps)로 내보냅니다.
+![시스템 구조: 안경 노드가 방향 이벤트와 오디오를 WiFi로 보내고 PC가 분류·융합해 브라우저에 표시](docs/images/principle/system.svg)
 
 하나의 소리 입력이 **방향(DOA)** 과 **종류(AI 분류)** 로 나뉘어 병렬로 처리된 뒤 하나의 결과로 합쳐집니다. 마이크로초 단위 시간차를 다루는 방향 계산은 기기에서, 연산량이 큰 AI 분류는 PC에서 맡습니다.
 
@@ -160,14 +141,7 @@ for (int k = PHAT_K_LO; k <= PHAT_K_HI; k++) {
 
 ### 3. 방향 + IMU + AI 분류 융합
 
-```mermaid
-flowchart LR
-    S["소리 입력<br/>마이크 4개"] --> D["방향 추정<br/>TDOA · GCC-PHAT"]
-    S --> C["종류 분류<br/>YAMNet"]
-    D --> I["IMU 보정<br/>고개 회전 반영"]
-    I --> R["결과<br/>예: 자동차 경적 · 오른쪽"]
-    C --> R
-```
+![처리 흐름: 소리 입력이 방향 추정과 소리 분류로 나뉘어 병렬 처리된 뒤 하나의 결과로 합쳐짐](docs/images/principle/fusion.svg)
 
 - **IMU 보정**: 마이크가 안경에 붙어 있어 고개를 돌리면 측정 기준도 함께 돌아갑니다. 자이로 Z축을 적분한 yaw를 방향 이벤트에 함께 실어 보내고, 대시보드는 `φ + 발생 시점 yaw − 현재 yaw`로 표시 위치를 계산합니다. 그래서 고개를 돌려도 표시가 소리 난 쪽을 계속 가리킵니다.
 - **드리프트 대응**: 자이로만 쓰므로 오차가 쌓일 수 있습니다. 약 2초 동안 변동 폭이 1dps 미만이면 정지로 보고 바이어스를 갱신하며, 대시보드의 영점 버튼으로 정면을 다시 잡을 수 있습니다.
