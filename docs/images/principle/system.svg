@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<defs><marker id="k" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="13" refY="8" orient="auto"><path d="M0,0L16,8L0,16z" fill="#334155"/></marker></defs>
+<rect width="1200" height="470" fill="#ffffff"/>
+<rect x="16" y="16" width="500" height="438" rx="16" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<rect x="626" y="16" width="266" height="438" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="958" y="16" width="226" height="438" rx="16" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<g font-size="20" font-weight="700" text-anchor="middle">
+<text x="266" y="52" fill="#0f766e">안경 노드 (ESP32-S3)</text>
+<text x="759" y="52" fill="#1d4ed8">PC (serve.py 중계 서버)</text>
+<text x="1071" y="52" fill="#6d28d9">브라우저 대시보드</text>
+</g>
+<g fill="#ffffff" stroke="#0f766e" stroke-width="2">
+<rect x="36" y="208" width="130" height="78" rx="10"/>
+<rect x="206" y="84" width="150" height="92" rx="10"/>
+<rect x="206" y="202" width="150" height="90" rx="10"/>
+<rect x="206" y="348" width="150" height="72" rx="10"/>
+<rect x="386" y="130" width="112" height="112" rx="10"/>
+</g>
+<g fill="#ffffff" stroke="#1d4ed8" stroke-width="2">
+<rect x="646" y="130" width="226" height="112" rx="10"/>
+<rect x="646" y="324" width="226" height="112" rx="10"/>
+</g>
+<rect x="976" y="130" width="190" height="112" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<g font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">
+<text x="101" y="240">INMP441 ×4</text>
+<text x="281" y="116">방향 계산</text>
+<text x="281" y="234">IMU</text>
+<text x="281" y="380">오디오 전송</text>
+<text x="442" y="168">방향 이벤트</text>
+<text x="759" y="166">방향 × 종류 융합</text>
+<text x="759" y="360">YAMNet 분류</text>
+<text x="1071" y="166">doa-compass.html</text>
+</g>
+<g font-size="15" fill="#334155" text-anchor="middle">
+<text x="101" y="266">48kHz I2S</text>
+<text x="281" y="140">온셋 + GCC-PHAT</text>
+<text x="281" y="162">TDOA → φ</text>
+<text x="281" y="258">MPU-9250 계열</text>
+<text x="281" y="280">자이로 → yaw</text>
+<text x="281" y="404">16kHz로 낮춤</text>
+<text x="442" y="196">φ + 발생</text>
+<text x="442" y="218">시점 yaw</text>
+<text x="759" y="194">최근 2초 이내 이벤트와</text>
+<text x="759" y="218">묶어 alert / sound 발행</text>
+<text x="759" y="388">521클래스 + 커스텀 지문</text>
+<text x="759" y="412">0.975초 창, 0.5초마다</text>
+<text x="1071" y="194">방향 + 종류 표시</text>
+<text x="1071" y="218">PC·태블릿·폰 동시</text>
+</g>
+<g fill="none" stroke="#334155" stroke-width="2.5">
+<path d="M101,208V130H202" marker-end="url(#k)"/>
+<path d="M101,286V384H202" marker-end="url(#k)"/>
+<path d="M356,130H371V166H382" marker-end="url(#k)"/>
+<path d="M356,247H371V210H382" marker-end="url(#k)"/>
+<path d="M498,186H642" marker-end="url(#k)"/>
+<path d="M356,384H642" marker-end="url(#k)"/>
+<path d="M759,324V246" marker-end="url(#k)"/>
+<path d="M872,186H972" marker-end="url(#k)"/>
+</g>
+<g font-size="15" font-weight="700" fill="#334155" text-anchor="middle">
+<text x="571" y="132">WiFi TCP</text>
+<text x="571" y="152">:9000</text>
+<text x="571" y="174">JSON 라인</text>
+<text x="571" y="348">같은 연결</text>
+<text x="571" y="370">약 46KB/s</text>
+<text x="925" y="174">SSE</text>
+</g>
+<text x="1071" y="300" font-size="15" fill="#334155" text-anchor="middle">WiFi를 쓸 수 없으면</text>
+<text x="1071" y="324" font-size="15" fill="#334155" text-anchor="middle">같은 JSON을 USB 시리얼</text>
+<text x="1071" y="348" font-size="15" fill="#334155" text-anchor="middle">(921600bps)로 전송</text>
+</svg>

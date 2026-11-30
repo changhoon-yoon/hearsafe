@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<defs>
+<marker id="r" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto"><path d="M0,0L18,9L0,18z" fill="#dc2626"/></marker>
+<marker id="k" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0,0L14,7L0,14z" fill="#334155"/></marker>
+</defs>
+<rect width="1200" height="430" fill="#ffffff"/>
+<g fill="#ffffff" stroke="#cbd5e1" stroke-width="2">
+<rect x="16" y="16" width="366" height="398" rx="14"/>
+<rect x="417" y="16" width="366" height="398" rx="14"/>
+<rect x="818" y="16" width="366" height="398" rx="14"/>
+</g>
+<g fill="#334155">
+<path d="M386,210h14v-9l14,18l-14,18v-9h-14z"/>
+<path d="M787,210h14v-9l14,18l-14,18v-9h-14z"/>
+</g>
+<g font-size="20" font-weight="700" fill="#1e3a8a" text-anchor="middle">
+<text x="199" y="50">1. 마이크 쌍의 시간차</text>
+<text x="600" y="50">2. 축 성분으로 변환</text>
+<text x="1001" y="50">3. 360° 방향각 합성</text>
+</g>
+<circle cx="338" cy="92" r="10" fill="#dc2626"/>
+<text x="338" y="76" font-size="15" text-anchor="middle" fill="#dc2626">소리</text>
+<line x1="328" y1="102" x2="222" y2="202" stroke="#dc2626" stroke-width="3" marker-end="url(#r)"/>
+<line x1="99" y1="222" x2="299" y2="222" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="199" y1="122" x2="199" y2="322" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<g fill="#1d4ed8"><circle cx="99" cy="222" r="20"/><circle cx="299" cy="222" r="20"/></g>
+<g fill="#0f766e"><circle cx="199" cy="122" r="20"/><circle cx="199" cy="322" r="20"/></g>
+<g font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+<text x="99" y="227">M1</text><text x="299" y="227">M2</text><text x="199" y="127">M3</text><text x="199" y="327">M4</text>
+</g>
+<text x="199" y="372" font-size="16" text-anchor="middle" fill="#334155">X쌍 M1–M2, Y쌍 M3–M4 · 간격 17cm</text>
+<text x="199" y="397" font-size="16" text-anchor="middle" fill="#334155">가까운 마이크에 먼저 도착 → τx, τy</text>
+<line x1="470" y1="262" x2="740" y2="262" stroke="#334155" stroke-width="2" marker-end="url(#k)"/>
+<line x1="520" y1="310" x2="520" y2="84" stroke="#334155" stroke-width="2" marker-end="url(#k)"/>
+<path d="M660,122V262M660,122H520" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<line x1="520" y1="262" x2="660" y2="262" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="520" y1="262" x2="520" y2="122" stroke="#0f766e" stroke-width="5"/>
+<line x1="520" y1="262" x2="658" y2="124" stroke="#dc2626" stroke-width="4" marker-end="url(#r)"/>
+<text x="590" y="286" font-size="17" text-anchor="middle" fill="#1d4ed8" font-weight="700">−sx</text>
+<text x="496" y="198" font-size="17" text-anchor="middle" fill="#0f766e" font-weight="700">sy</text>
+<text x="736" y="250" font-size="15" text-anchor="middle" fill="#334155">오른쪽</text>
+<text x="534" y="94" font-size="15" fill="#334155">위</text>
+<rect x="450" y="326" width="300" height="72" rx="10" fill="#f1f5f9"/>
+<text x="600" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">s = τ · c / d</text>
+<text x="600" y="383" font-size="15" text-anchor="middle" fill="#334155">c = 343m/s, d = 0.17m, +sx는 왼쪽</text>
+<circle cx="1001" cy="198" r="92" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M909,198H1093M1001,106V290" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M1035,198A34,34 0 0 0 1025,174" fill="none" stroke="#dc2626" stroke-width="2"/>
+<line x1="1001" y1="198" x2="1064" y2="135" stroke="#dc2626" stroke-width="4" marker-end="url(#r)"/>
+<text x="1052" y="187" font-size="18" text-anchor="middle" fill="#dc2626" font-weight="700">φ</text>
+<circle cx="1001" cy="198" r="5" fill="#334155"/>
+<g font-size="15" fill="#334155" text-anchor="middle">
+<text x="1001" y="96">90° 위</text><text x="1001" y="311">270° 아래</text>
+<text x="1130" y="194">0°</text><text x="1130" y="214">오른쪽</text>
+<text x="872" y="194">180°</text><text x="872" y="214">왼쪽</text>
+</g>
+<rect x="846" y="326" width="310" height="72" rx="10" fill="#f1f5f9"/>
+<text x="1001" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">φ = atan2(sy, −sx) − 45°</text>
+<text x="1001" y="383" font-size="15" text-anchor="middle" fill="#334155">−45°는 안경 장착 각도 보정값</text>
+</svg>
