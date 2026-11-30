@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<defs><marker id="k" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0,0L14,7L0,14z" fill="#334155"/></marker></defs>
+<rect width="1200" height="440" fill="#ffffff"/>
+<g fill="#ffffff" stroke-width="2">
+<rect x="16" y="16" width="366" height="408" rx="14" stroke="#f97316"/>
+<rect x="417" y="16" width="366" height="408" rx="14" stroke="#16a34a"/>
+<rect x="818" y="16" width="366" height="408" rx="14" stroke="#1d4ed8"/>
+</g>
+<g fill="#334155">
+<path d="M386,210h14v-9l14,18l-14,18v-9h-14z"/>
+<path d="M787,210h14v-9l14,18l-14,18v-9h-14z"/>
+</g>
+<g font-size="21" font-weight="700" text-anchor="middle">
+<text x="199" y="52" fill="#c2410c">1. 일반 상관</text>
+<text x="600" y="52" fill="#15803d">2. GCC-PHAT</text>
+<text x="1001" y="52" fill="#1e3a8a">3. 온셋 정렬</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="199" y="84">에너지가 가장 큰 경로를 찾습니다</text>
+<text x="600" y="84">주파수별 크기를 1로 맞추고 위상만 씁니다</text>
+<text x="1001" y="84">소리가 시작된 직후 구간만 씁니다</text>
+</g>
+<path d="M56,300H350" stroke="#334155" stroke-width="2" marker-end="url(#k)"/>
+<path d="M56,300V112" stroke="#334155" stroke-width="2" marker-end="url(#k)"/>
+<path d="M60,298H118C136,298 138,220 150,220S164,298 182,298H222C242,298 246,142 262,142S282,298 302,298H336" fill="none" stroke="#f97316" stroke-width="4"/>
+<g font-size="15" text-anchor="middle">
+<text x="150" y="208" fill="#64748b">직접음</text>
+<text x="262" y="132" fill="#c2410c" font-weight="700">반사음</text>
+<text x="330" y="324" fill="#334155">지연 τ</text>
+</g>
+<rect x="46" y="352" width="306" height="48" rx="10" fill="#ffedd5"/>
+<text x="199" y="382" font-size="17" font-weight="700" text-anchor="middle" fill="#c2410c">잔향이 크면 방향을 잘못 고릅니다</text>
+<path d="M457,300H751" stroke="#334155" stroke-width="2" marker-end="url(#k)"/>
+<path d="M457,300V112" stroke="#334155" stroke-width="2" marker-end="url(#k)"/>
+<path d="M461,298H519C537,298 539,142 551,142S565,298 583,298H623C643,298 647,232 663,232S683,298 703,298H737" fill="none" stroke="#16a34a" stroke-width="4"/>
+<g font-size="15" text-anchor="middle">
+<text x="551" y="132" fill="#15803d" font-weight="700">직접음</text>
+<text x="663" y="220" fill="#64748b">반사음</text>
+<text x="731" y="324" fill="#334155">지연 τ</text>
+</g>
+<rect x="447" y="352" width="306" height="48" rx="10" fill="#dcfce7"/>
+<text x="600" y="382" font-size="17" font-weight="700" text-anchor="middle" fill="#15803d">직접음의 시간차에 표가 모입니다</text>
+<rect x="900" y="134" width="84" height="172" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M848,220H1156" stroke="#334155" stroke-width="2" marker-end="url(#k)"/>
+<path d="M852,220H900L908,186L916,256L924,158L932,284L940,172L948,262L956,190L964,246L972,202L980,236L990,176L1000,268L1010,152L1020,288L1030,168L1040,272L1050,184L1060,252L1070,196L1080,242L1092,204L1104,234L1118,212L1132,226L1146,220" fill="none" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"/>
+<g font-size="15" text-anchor="middle">
+<text x="942" y="124" fill="#1e3a8a" font-weight="700">5.3ms 창</text>
+<text x="942" y="330" fill="#1e3a8a">사용</text>
+<text x="1070" y="330" fill="#64748b">반사음 구간(제외)</text>
+<text x="1140" y="250" fill="#334155">시간</text>
+</g>
+<rect x="848" y="352" width="306" height="48" rx="10" fill="#dbeafe"/>
+<text x="1001" y="382" font-size="17" font-weight="700" text-anchor="middle" fill="#1e3a8a">반사음이 끼기 전에 판정합니다</text>
+</svg>
